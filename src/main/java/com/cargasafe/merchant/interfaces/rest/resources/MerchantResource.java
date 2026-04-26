@@ -1,0 +1,5 @@
+package com.cargasafe.merchant.interfaces.rest.resources;
+
+public record MerchantResource(Long id, String name, String contactEmail, String fiscalAddress, String ruc,
+                               boolean isActive) {
+}
