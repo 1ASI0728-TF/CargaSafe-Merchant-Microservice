@@ -3,9 +3,9 @@ spring:
     name: merchant-service
 
   datasource:
-    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/cargasafe_merchant}
-    username: ${PGUSER:postgres}
-    password: ${PGPASSWORD:postgres}
+    url: jdbc:postgresql://${PGHOST}:${PGPORT}/${PGDATABASE}
+    username: ${PGUSER}
+    password: ${PGPASSWORD}
     driver-class-name: org.postgresql.Driver
 
   jpa:
